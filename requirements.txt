@@ -1,0 +1,6 @@
+yfinance
+duckduckgo-search
+streamlit
+pandas
+langchain
+langchain-google-genai
